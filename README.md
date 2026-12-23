@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/doniyor), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-11-11 |
+| [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-11 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-11 |
 
 <!-- datadriven:index:end -->
